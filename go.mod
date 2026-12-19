@@ -3,7 +3,7 @@ module github.com/netcracker/qubership-core-lib-go-dbaas-clickhouse-client/v2
 go 1.27.0
 
 require (
-	github.com/ClickHouse/clickhouse-go/v2 v2.52.0
+	github.com/ClickHouse/clickhouse-go/v2 v2.53.0
 	github.com/netcracker/qubership-core-lib-go-dbaas-base-client/v3 v3.9.2
 	github.com/netcracker/qubership-core-lib-go/v3 v3.16.2
 	github.com/stretchr/testify v1.12.1
